@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Revive & Renew Handyman Services</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Home repairs, deck restoration and wood fences in Canton, MI and nearby. Call or text 734-431-5280 for a quote.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600&family=Zilla+Slab:wght@700&display=swap">
+<style>
+:root{--ink:#20302f;--cedar:#a94f1f;--sky:#bfe3ea;--tape:#ffd02e;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:17px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(30px,4.5vw,42px)}h3{font-size:25px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(44px,6vw,80px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border:2px solid var(--ink);border-radius:6px;font:600 17px/1.2 "Work Sans",system-ui,sans-serif;text-decoration:none;background:none;color:var(--ink);cursor:pointer}
+.main{background:var(--tape)}
+:focus-visible{outline:3px solid #0a5fb4;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero{background:linear-gradient(#8fcbd8,#e9f3e4 82%)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:14px}
+nav b{font:700 23px "Zilla Slab",Georgia,serif;margin-right:auto}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.pitch{padding-block:clamp(24px,4vw,52px) clamp(24px,3vw,40px);display:grid;gap:18px}
+.pitch h1{max-width:17ch}.pitch p{font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.yard{position:relative;height:clamp(290px,36vw,400px);overflow:hidden}
+.trees{position:absolute;inset:0 0 auto;width:100%;height:75%}
+.fence{position:absolute;inset:auto 0 62px;height:clamp(200px,27vw,300px);background-repeat:repeat-x;background-size:auto 100%}
+.old{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 300'%3E%3Cpath fill='%236f7472' d='M0 60h160v26H0zM0 215h160v26H0z'/%3E%3Cpath fill='%23a3a8a4' d='M3 22 17 6h46l14 16v278H3z'/%3E%3Cpath fill='%23969c98' d='M83 26 97 10h46l14 16v274H83z'/%3E%3Cpath fill='%237f8582' d='M68 12l9 10v278h-9zM148 16l9 10v274h-9z'/%3E%3Cpath fill='none' stroke='%23757b78' stroke-width='2.5' d='M22 30c8 60-6 110 2 260M46 14c-6 70 8 120-2 200M104 40c-6 60 8 120 0 250M128 20c6 50-8 90 2 150'/%3E%3Cpath fill='%23585e5b' d='M34 128c9-8 17 4 9 13s-18-3-9-13M112 190c8-7 15 4 8 12s-16-4-8-12'/%3E%3Cg fill='%23714a35'%3E%3Ccircle cx='20' cy='73' r='4'/%3E%3Ccircle cx='58' cy='73' r='4'/%3E%3Ccircle cx='100' cy='73' r='4'/%3E%3Ccircle cx='138' cy='73' r='4'/%3E%3Ccircle cx='20' cy='228' r='4'/%3E%3Ccircle cx='58' cy='228' r='4'/%3E%3Ccircle cx='100' cy='228' r='4'/%3E%3Ccircle cx='138' cy='228' r='4'/%3E%3C/g%3E%3C/svg%3E")}
+.new{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 300'%3E%3Cpath fill='%23803a14' d='M0 60h160v26H0zM0 215h160v26H0z'/%3E%3Cpath fill='%23d98445' d='M3 22 17 6h46l14 16v278H3z'/%3E%3Cpath fill='%23cb7436' d='M83 22 97 6h46l14 16v278H83z'/%3E%3Cpath fill='%23b05f28' d='M68 12l9 10v278h-9zM148 12l9 10v278h-9z'/%3E%3Cpath fill='%23eda364' d='M3 22 8 17v283H3zM83 22l5-5v283h-5z'/%3E%3Cpath fill='none' stroke='%23b9652c' stroke-width='2' d='M24 20c8 70-6 120 2 270M48 14c-6 70 8 160-2 280M106 20c-6 80 8 130 0 270M130 14c6 80-8 150 2 280'/%3E%3Cpath fill='%2391441a' d='M34 128c6-6 12 3 6 9s-12-2-6-9'/%3E%3C/svg%3E");clip-path:inset(0 calc(100% - var(--s,58%)) 0 0)}
+.seam{position:absolute;bottom:62px;left:var(--s,58%);width:6px;margin-left:-3px;height:clamp(200px,27vw,300px);background:var(--tape)}
+.lawn{position:absolute;inset:auto 0 0;height:66px;background:linear-gradient(#6f9a4a 0 9px,#588339 9px)}
+.slide{position:absolute;inset:auto 0 8px;display:flex;align-items:center;gap:14px;color:#fff;font-weight:600;font-size:15px}
+.slide input{flex:1;height:44px;margin:0;accent-color:var(--tape);cursor:ew-resize}
+@media(max-width:600px){nav a:not(.tel){display:none}}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:36px clamp(28px,4vw,56px);margin-top:32px}
+.svc svg{width:84px;height:84px;display:block;margin-bottom:14px}
+.svc ul{margin:12px 0 0;padding-left:20px}.svc li{margin:4px 0}
+.how{background:var(--cedar);color:#fff}
+.how ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:26px clamp(28px,4vw,56px)}
+.how li{border-top:3px solid var(--tape);padding-top:14px}.how p{margin-top:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:44px clamp(32px,6vw,88px)}
+.towns{list-style:none;margin:22px 0 0;padding:0;columns:2;font:700 24px/1.7 "Zilla Slab",Georgia,serif}
+.hrs{margin:22px 0 0;display:grid;gap:10px}
+.hrs div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;border-bottom:1px solid #c9d2cf;padding-bottom:10px}
+.hrs dt{font-weight:600}.hrs dd{margin:0}
+.quote{background:var(--sky)}
+form{display:grid;gap:16px}label.f{display:grid;gap:6px;font-weight:600}
+.f input,.f select,.f textarea{width:100%;min-height:48px;padding:11px 12px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:16px/1.4 "Work Sans",system-ui,sans-serif}
+.msg{background:#fff;border-radius:16px 16px 16px 4px;padding:18px 20px;margin:18px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+#done{min-height:26px;margin-top:10px;font-weight:600}
+footer{background:var(--ink);color:#fff;padding-block:32px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<nav aria-label="Main"><b>Revive &amp; Renew</b><a href="#services">Services</a><a href="#area">Area and hours</a><a href="#quote">Get a quote</a><a class="tel" href="tel:+17344315280">734-431-5280</a></nav>
+<div class="pitch">
+<h1>Home repairs, decks and fences in Canton, MI</h1>
+<p>Revive &amp; Renew Handyman Services fixes what is worn out and builds what is missing. Text a few photos and tell us what you need.</p>
+<div class="acts"><a class="btn main" href="sms:+17344315280">Text 734-431-5280</a><a class="btn" href="tel:+17344315280">Call us</a></div>
+</div>
+</div>
+<div class="yard" id="yard">
+<svg class="trees" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="905" cy="80" r="42" fill="#fff3b8"/><path fill="#a9cfae" d="M0 300V170c60-60 130-50 170 0 50-80 150-80 190 0 60-50 120-40 160 20 60-90 180-90 230 0 50-50 110-50 150 0 60-80 160-70 200 0 40-40 80-40 100-10v120z"/><path fill="#7fae82" d="M0 300V230c70-50 130-30 170 10 60-70 140-60 190 0 80-50 150-30 200 10 70-60 160-60 220 0 60-50 140-40 190 0 60-50 160-50 230-10v60z"/></svg>
+<div class="fence old"></div><div class="fence new"></div><div class="seam"></div><div class="lawn"></div>
+<label class="slide wrap" for="wear"><span>Weathered to restored</span><input id="wear" type="range" min="0" max="100" value="58"></label>
+</div>
+</header>
+<section class="band" id="services"><div class="wrap">
+<h2>What we do</h2>
+<div class="svc">
+<article><svg viewBox="0 0 84 84" aria-hidden="true"><path fill="#a94f1f" d="M36 34h12l3 44H33z"/><path fill="#7d3812" d="M44 34h4l3 44h-6z"/><path fill="#56686a" d="M16 12h42c10 0 14 8 14 16-6-5-10-5-16-4v10H16z"/><path fill="#8fa3a5" d="M16 12h42c4 0 7 1 9 4H16z"/></svg>
+<h3>Home repairs</h3><p>The list that keeps growing, handled in one visit when we can.</p><ul><li>Drywall patches</li><li>Doors, trim and hardware</li><li>General fixes around the house</li></ul></article>
+<article><svg viewBox="0 0 84 84" aria-hidden="true"><path fill="#d98445" d="M4 40h76v12H4z"/><path fill="#b05f28" d="M4 52h76v7H4zM10 59h9v19h-9zM65 59h9v19h-9z"/><path fill="#7d3812" d="M8 10h7v30H8zM69 10h7v30h-7zM24 18h4v22h-4zM36 18h4v22h-4zM48 18h4v22h-4zM58 18h4v22h-4z"/><path fill="#a94f1f" d="M4 8h76v8H4z"/></svg>
+<h3>Deck restoration</h3><p>Bring a gray, tired deck back before it needs replacing.</p><ul><li>Board and railing repair</li><li>Cleaning and sanding</li><li>Stain and seal</li></ul></article>
+<article><svg viewBox="0 0 84 84" aria-hidden="true"><path fill="#7d3812" d="M2 28h80v7H2zM2 58h80v7H2z"/><path fill="#d98445" d="M5 16l8-9 8 9v62H5zM24 16l8-9 8 9v62H24zM43 16l8-9 8 9v62H43zM62 16l8-9 8 9v62H62z"/><path fill="#b05f28" d="M17 11l4 5v62h-4zM36 11l4 5v62h-4zM55 11l4 5v62h-4zM74 11l4 5v62h-4z"/></svg>
+<h3>Fences and gates</h3><p>Wood privacy fences laid out, set and finished with a gate that latches.</p><ul><li>New privacy fence</li><li>Gate installation</li><li>Fence repair</li></ul></article>
+</div>
+</div></section>
+<section class="band how"><div class="wrap">
+<h2>How a job works</h2>
+<ol><li><h3>Send photos</h3><p>Text what needs doing and where you are.</p></li><li><h3>Get a quote</h3><p>We ask questions, look at the job if needed and give you a price.</p></li><li><h3>We do the work</h3><p>You approve the quote, we pick a date and get it done.</p></li></ol>
+</div></section>
+<section class="band" id="area"><div class="wrap two">
+<div><h2>Where we work</h2><ul class="towns"><li>Canton</li><li>Plymouth</li><li>Northville</li><li>Livonia</li><li>Westland</li><li>Novi</li><li>Ypsilanti</li><li>Ann Arbor</li></ul></div>
+<div><h2>Hours</h2><dl class="hrs"><div><dt>Monday to Saturday</dt><dd>7am to 8pm</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div></dl></div>
+</div></section>
+<section class="band quote" id="quote"><div class="wrap two">
+<div><h2>Get a quote by text</h2><p style="margin:12px 0 22px">Fill this in and it writes the text for you.</p>
+<form id="form">
+<label class="f" for="who">Your name<input id="who" autocomplete="name"></label>
+<label class="f" for="job">Type of job<select id="job"><option>Home repair</option><option>Deck restoration</option><option>Fence or gate</option><option>Something else</option></select></label>
+<label class="f" for="town">Your city<input id="town" autocomplete="address-level2"></label>
+<label class="f" for="info">What needs doing<textarea id="info" rows="4"></textarea></label>
+</form></div>
+<div><h3>Your text to 734-431-5280</h3><div class="msg" id="msg">Hi, I need a quote.</div>
+<div class="acts"><a class="btn main" id="send" href="sms:+17344315280">Open in messages</a><button class="btn" id="copy" type="button">Copy text</button></div>
+<p id="done" role="status"></p><p>Nothing is sent until you send it from your phone. Add photos there if you have them.</p></div>
+</div></section>
+<footer><div class="wrap"><span>Revive &amp; Renew Handyman Services, Canton, MI</span><a href="tel:+17344315280">734-431-5280</a></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const wear=()=>$('yard').style.setProperty('--s',$('wear').value+'%');
+$('wear').addEventListener('input',wear);
+const write=()=>{
+const v=i=>$(i).value.trim(),kind=v('job')==='Something else'?'a job':'a '+v('job').toLowerCase()+(v('job')==='Fence or gate'?' job':'');
+const t='Hi'+(v('who')?', this is '+v('who'):'')+'. I need a quote for '+kind+(v('town')?' in '+v('town'):'')+'.'+(v('info')?' '+v('info'):'');
+$('msg').textContent=t;$('send').href='sms:+17344315280?&body='+encodeURIComponent(t);
+};
+$('form').addEventListener('input',write);
+$('form').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{
+try{await navigator.clipboard.writeText($('msg').textContent);$('done').textContent='Copied. Paste it in a text to 734-431-5280.'}
+catch{$('done').textContent='Copy was blocked. Press and hold the message to copy it.'}
+});
+wear();write();
+}
+</script>
+</body>
+</html>
