@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample contractor website | Hickory Lane Power Washing</title>
+<meta name="description" content="A sample website for a made-up power washing company, built by Noah Szmagaj in Canton, Michigan.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0c3440;--water:#12657a;--mist:#e8eeed;--paper:#fbfcfb;--ink:#14272d;--soft:#4b6067;--line:#cbd7d6;--sun:#ffc62b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Barlow,system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.7rem,11vw,5rem)}
+h2{font-size:clamp(2rem,7vw,3rem)}
+p{margin:0}
+a{color:inherit}
+.note{background:var(--sun);color:#2b2000;text-align:center;padding:9px 16px;font-weight:600;font-size:15px;line-height:1.35}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
+.name{font:700 1.45rem/1 "Barlow Condensed","Arial Narrow",sans-serif}
+.bar button{padding:10px 16px}
+button,.btn{font:600 1rem/1.2 Barlow,system-ui,sans-serif;border:0;border-radius:6px;background:var(--sun);color:#2b2000;padding:15px 22px;cursor:pointer;text-decoration:none;display:inline-block}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--water);outline-offset:3px}
+.intro{padding-top:30px;padding-bottom:30px;display:grid;gap:16px}
+.intro p{font-size:1.15rem;max-width:34em;color:#d5e4e6}
+.wash{position:relative;height:clamp(300px,62vw,560px);overflow:hidden;background:#9fb4b6;--x:52%}
+.wash svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wash .dirty{clip-path:inset(0 0 0 var(--x))}
+.wash .edge{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.wash .edge::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.wash .edge::before{content:"\2194";position:absolute;z-index:1;top:50%;left:50%;transform:translate(-50%,-54%);color:var(--deep);font-size:24px;font-weight:700}
+.wash input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.wash:focus-within{outline:4px solid var(--sun);outline-offset:-4px}
+.tag{position:absolute;bottom:14px;background:rgba(12,52,64,.88);color:#fff;padding:5px 11px;border-radius:4px;font-weight:600;font-size:15px;pointer-events:none}
+section{padding:58px 0}
+.jobs{display:grid;gap:0;margin:26px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.jobs li{display:grid;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.jobs h3{font-size:1.6rem}
+.jobs p{color:var(--soft)}
+.price{background:var(--mist)}
+.calc{display:grid;gap:22px;margin-top:26px}
+label{display:block;font-weight:600;margin-bottom:7px}
+select,input[type=text]{width:100%;font:500 1.05rem Barlow,system-ui,sans-serif;padding:14px;border:1.5px solid #8aa0a4;border-radius:6px;background:#fff;color:var(--ink)}
+input[type=range].size{width:100%;accent-color:var(--water);height:32px}
+.result{background:var(--deep);color:#fff;border-radius:8px;padding:24px}
+.result b{display:block;font:700 3.2rem/1 "Barlow Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums;margin:6px 0 10px}
+.result p{color:#d5e4e6}
+.result button{margin-top:18px;width:100%}
+.preview{margin-top:16px;background:#fff;color:var(--ink);border-radius:8px;padding:14px 16px}
+.preview strong{display:block;margin-bottom:4px}
+.reviews{border:2px dashed #8aa0a4;border-radius:8px;padding:26px 22px;margin-top:24px;max-width:46em}
+.towns{font:600 clamp(1.5rem,5.4vw,2.3rem)/1.3 "Barlow Condensed","Arial Narrow",sans-serif;margin-top:18px;color:var(--water)}
+.offer{background:var(--deep);color:#fff}
+.offer .wrap{display:grid;gap:18px}
+.offer p{max-width:38em;color:#d5e4e6;font-size:1.1rem}
+.offer ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.stick{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;z-index:5}
+.stick .btn{flex:1;text-align:center}
+.stick .alt{background:var(--deep);color:#fff}
+@media(min-width:760px){.jobs{grid-template-columns:1fr 1fr;column-gap:48px}.calc{grid-template-columns:1fr 1fr;align-items:start;column-gap:48px}.stick{justify-content:center}.stick .btn{flex:0 1 260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="note">Sample website. This company is made up, and yours would have your name, photos and number.</div>
+<header>
+  <div class="wrap bar"><span class="name">Hickory Lane Power Washing</span><button type="button" data-go="price">Get a price</button></div>
+  <div class="wrap intro">
+    <h1>Your driveway was not always gray.</h1>
+    <p>House washing, concrete and decks around western Wayne County. Slide the picture to see what comes off.</p>
+  </div>
+</header>
+
+<div class="wash" id="wash">
+  <svg viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <symbol id="scene" viewBox="0 0 1000 560">
+        <rect width="1000" height="560" fill="#bcdbe6"/>
+        <path d="M0 300h1000v260H0z" fill="#76a05a"/>
+        <path d="M120 150 500 30l380 120v190H120z" fill="#eef1ea"/>
+        <path d="M84 162 500 22l416 140-14 26L500 54 98 188z" fill="#3c4a50"/>
+        <g stroke="#d4dad0" stroke-width="3"><path d="M120 190h760M120 220h760M120 250h760M120 280h760M120 310h760"/></g>
+        <rect x="300" y="180" width="400" height="162" fill="#fff" stroke="#c4ccc6" stroke-width="6"/>
+        <g stroke="#ccd4ce" stroke-width="4"><path d="M300 220h400M300 260h400M300 300h400M400 180v162M500 180v162M600 180v162"/></g>
+        <rect x="160" y="200" width="90" height="84" fill="#5c8ea0" stroke="#fff" stroke-width="8"/>
+        <rect x="750" y="200" width="90" height="142" fill="#a8432f" stroke="#fff" stroke-width="8"/>
+        <path d="M290 342h420l210 218H80z" fill="#dcdcd3"/>
+        <g stroke="#bdbeb4" stroke-width="4" fill="none"><path d="M500 342v218M236 400h528M172 470h656"/></g>
+      </symbol>
+      <filter id="grime" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".018 .03" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .16  0 0 0 0 .17  0 0 0 0 .11  0 0 0 2.6 -.85"/></filter>
+      <clipPath id="drive"><path d="M290 342h420l210 218H80z"/></clipPath>
+      <clipPath id="walls"><path d="M120 181 500 54l380 127v161H120z"/></clipPath>
+    </defs>
+    <use href="#scene"/>
+  </svg>
+  <svg class="dirty" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <use href="#scene"/>
+    <g clip-path="url(#drive)"><rect y="342" width="1000" height="218" fill="#4a4c42" opacity=".5"/><rect y="342" width="1000" height="218" filter="url(#grime)"/></g>
+    <g clip-path="url(#walls)" opacity=".5"><rect y="54" width="1000" height="288" fill="#67704a" opacity=".45"/><rect y="54" width="1000" height="288" filter="url(#grime)"/></g>
+  </svg>
+  <span class="tag" style="left:14px">After</span><span class="tag" style="right:14px">Before</span>
+  <span class="edge"></span>
+  <input type="range" min="0" max="100" value="52" aria-label="Slide to compare the house after and before washing" id="slide">
+</div>
+
+<section><div class="wrap">
+  <h2>What we wash</h2>
+  <ul class="jobs">
+    <li><h3>Driveways and walks</h3><p>Oil spots, tire marks and winter salt.</p></li>
+    <li><h3>House siding</h3><p>Low pressure and soap, so nothing gets behind the vinyl.</p></li>
+    <li><h3>Decks and fences</h3><p>Cleaned gently and left ready for stain.</p></li>
+    <li><h3>Gutters</h3><p>Cleared by hand, then flushed to check the downspouts.</p></li>
+  </ul>
+</div></section>
+
+<section class="price" id="price"><div class="wrap">
+  <h2>See a price before you call</h2>
+  <div class="calc">
+    <div style="display:grid;gap:22px">
+      <div><label for="job">What needs washing?</label>
+        <select id="job"><option value="0.16">Driveway</option><option value="0.19">House siding</option><option value="0.27">Deck</option></select></div>
+      <div><label for="size">About how big? <span id="sizeOut">600 sq ft</span></label>
+        <input class="size" type="range" id="size" min="200" max="3000" step="100" value="600"></div>
+      <div><label for="who">Your first name</label><input type="text" id="who" autocomplete="off" placeholder="Jamie"></div>
+    </div>
+    <div class="result">
+      <p>Rough price</p><b id="cost"></b>
+      <p>Sample numbers. Your site would use your own prices, or skip this part.</p>
+      <button type="button" id="send">Text this to the owner</button>
+      <div class="preview" id="preview" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What neighbors say</h2>
+  <div class="reviews"><p><strong>Your real Google reviews go here.</strong> You already earned them. This puts them in front of people who are deciding who to call.</p></div>
+</div></section>
+
+<section class="price"><div class="wrap">
+  <h2>Where we work</h2>
+  <p class="towns">Canton, Plymouth, Westland, Livonia, Wayne, Garden City, Belleville and Ypsilanti</p>
+</div></section>
+
+<section class="offer" id="offer"><div class="wrap">
+  <h2>Want one of these for your business?</h2>
+  <p>I'm Noah. I run a handyman business in Canton, and I build simple websites for local contractors.</p>
+  <ul><li>$500, with half up front and half when it's live</li><li>Built around your photos, services and reviews</li><li>Works on phones, with one tap to call or text you</li></ul>
+  <div><a class="btn" href="sms:+17344315280?&body=Hi%20Noah%2C%20I%20saw%20the%20sample%20website.">Text Noah, 734-431-5280</a></div>
+</div></section>
+
+<div class="stick"><a class="btn alt" href="#price">Try the price tool</a><a class="btn" href="#offer">Get one like this</a></div>
+
+<script>
+const $=id=>document.getElementById(id);
+$('slide').addEventListener('input',e=>$('wash').style.setProperty('--x',e.target.value+'%'));
+document.querySelector('[data-go]').addEventListener('click',()=>$('price').scrollIntoView());
+function range(){
+  const s=+$('size').value,m=s*+$('job').value+45,r=n=>Math.round(n/5)*5;
+  $('sizeOut').textContent=s.toLocaleString()+' sq ft';
+  return $('cost').textContent='$'+r(m*.9)+' to $'+r(m*1.15);
+}
+['job','size'].forEach(i=>$(i).addEventListener('input',()=>{range();$('preview').hidden=true}));
+range();
+$('send').addEventListener('click',()=>{
+  const p=$('preview'),n=$('who').value.trim()||'Jamie',j=$('job').selectedOptions[0].text.toLowerCase();
+  p.replaceChildren();
+  const h=document.createElement('strong');h.textContent='On your site, this would text you:';
+  const t=document.createElement('span');t.textContent='Hi, this is '+n+'. I need my '+j+' washed, about '+$('sizeOut').textContent+'. Your site said '+$('cost').textContent+'. When could you come by?';
+  p.append(h,t);p.hidden=false;
+});
+</script>
+</body>
+</html>
